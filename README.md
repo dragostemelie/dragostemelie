@@ -21,4 +21,5 @@ Currently at [Nestor](https://nestorup.com), working on an AI-native skills and 
 
 ### Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dragostemelie)
-[![Website](https://img.shields.io/badge/resume.drate.net-CC5E0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://resume.drate.net)
+[![Website](https://img.shields.io/badge/blog.drate.net-CC5E0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://blog.drate.net)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dragostemelie@gmail.com)
