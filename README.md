@@ -1,29 +1,24 @@
-# Hi there 👋
+# Hi, I'm Dragoș 👋
 
-I am a Front-End Developer experienced working with React and TypeScript. 
+**Software Developer** building web applications end to end: React and TypeScript on the front end, Node.js, Express and MySQL behind them.
+Currently at [Nestor](https://nestorup.com), working on an AI-native skills and talent intelligence platform.
 
-I am passionate about building proper architectures, aiming for simplicity and good coding practices. 
+- 🔭 Recently: PDF report engine with RTL support, AI-driven skill extraction, a reusable UI kit with Storybook
+- 🛠️ Side projects: VS Code tooling, MCP servers, a PWA feed reader, Go services
+- 🌐 Portfolio: [resume.drate.net](https://resume.drate.net) · Blog: [blog.drate.net](https://blog.drate.net)
 
-![My Stats](https://github-readme-stats.vercel.app/api?username=dragostemelie&show_icons=true&theme=transparent&hide_border=false&hide_title=true)
+### Tech
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?logo=storybook&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 
-The technologies I'm most familiar with:
-- HTML / CSS
-- JavaScript / TypeScript
-- React / Redux / Next.js 
-- CSS Modules / Styled Components / Material UI 
-- Figma
-
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs?username=dragostemelie&show_icons=true&locale=en&layout=compact&theme=transparent&hide_border=false)
-
----
-<p>
-<img src="https://api.daily.dev/devcards/6aa74901c73e464ab87fc2ffc70ffa28.png?r=2a8" width="300">
-</p>
-
-
-
-Feel free to reach out to me:
-
+### Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dragostemelie)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dragostemelie@gmail.com)
+[![Website](https://img.shields.io/badge/resume.drate.net-CC5E0B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://resume.drate.net)
