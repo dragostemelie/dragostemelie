@@ -3,7 +3,7 @@
 **Software Developer** building web applications end to end: React and TypeScript on the front end, Node.js, Express and MySQL behind them.
 Currently at [Nestor](https://nestorup.com), working on an AI-native skills and talent intelligence platform.
 
-- 🔭 Recently: PDF report engine with RTL support, AI-driven skill extraction, a reusable UI kit with Storybook
+- 🔭 Recently: PDF report engine with RTL support, AI-driven skill extraction
 - 🛠️ Side projects: VS Code tooling, MCP servers, a PWA feed reader, Go services
 - 🌐 Portfolio: [resume.drate.net](https://resume.drate.net) · Blog: [blog.drate.net](https://blog.drate.net)
 
